@@ -1,0 +1,4 @@
+- [x] Create a React app scaffold with Vite.
+- [x] Add `src/App.jsx` as the main component.
+- [x] Include basic styling and project metadata.
+- [x] Ensure README and .gitignore exist.
